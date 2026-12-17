@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>雪光来信 · 圣诞快乐</title>
+<meta name="description" content="送你一场星光与初雪交织的圣诞夜。">
+<meta name="theme-color" content="#040918"><meta name="referrer" content="no-referrer">
+<meta property="og:title" content="雪光来信 · 圣诞快乐"><meta property="og:description" content="星光落在雪上，心意落在你身旁。">
+<meta property="og:image" content="sky.jpg">
+<link rel="preload" href="script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%230b1730%22%2F%3E%3Cg%20stroke%3D%22%23c4e8ff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%3E%3Cpath%20transform%3D%22rotate%280%2032%2032%29%22%20d%3D%22M32%206V32M24%2012L32%2020L40%2012%22%2F%3E%3Cpath%20transform%3D%22rotate%2860%2032%2032%29%22%20d%3D%22M32%206V32M24%2012L32%2020L40%2012%22%2F%3E%3Cpath%20transform%3D%22rotate%28120%2032%2032%29%22%20d%3D%22M32%206V32M24%2012L32%2020L40%2012%22%2F%3E%3Cpath%20transform%3D%22rotate%28180%2032%2032%29%22%20d%3D%22M32%206V32M24%2012L32%2020L40%2012%22%2F%3E%3Cpath%20transform%3D%22rotate%28240%2032%2032%29%22%20d%3D%22M32%206V32M24%2012L32%2020L40%2012%22%2F%3E%3Cpath%20transform%3D%22rotate%28300%2032%2032%29%22%20d%3D%22M32%206V32M24%2012L32%2020L40%2012%22%2F%3E%3C%2Fg%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%225%22%20fill%3D%22%23fff7d0%22%2F%3E%3C%2Fsvg%3E">
+<style>
+@font-face{font-family:Vibes;src:url('script.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;width:100%;background:#040918;color:#f5f9ff;overflow:hidden;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+body{position:relative;display:grid;place-items:center;-webkit-tap-highlight-color:transparent}
+body:before{content:"";position:absolute;inset:-70px;background:center /cover no-repeat url('sky.jpg');opacity:.45;filter:blur(62px) saturate(130%);pointer-events:none}
+main{width:min(100vw,56.25vh);height:100%;position:relative;isolation:isolate;max-height:100vh;user-select:none;overflow:hidden;background:#030918;box-shadow:0 0 124px #080b2190}
+@supports(height:100dvh){main{height:100dvh;max-height:100dvh;width:min(100vw,56.25dvh)}}
+.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}
+.cover{pointer-events:none;background-color:#050a17;background-image:linear-gradient(to top,#040918 2%,rgba(1,7,21,.56) 21%,transparent 39%,transparent 88%,#040918 96%),url('sky.jpg');background-position:center,center 28%;background-size:100% 100%,100% auto;background-repeat:no-repeat;transition:opacity .36s}
+.cover:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 69%,#03091942)}
+.title{position:absolute;text-align:center;top:64%;width:100%;font-family:Georgia,"Songti SC","STSong","Noto Serif CJK SC",serif;text-shadow:0 2px 24px #80bfff7a;z-index:2}
+.title h1{font-size:clamp(23px,min(9.7vw,5.32vh),52px);font-weight:400;letter-spacing:.28em;text-indent:.28em;margin:0 0 .16em}
+.title em{display:block;color:#ffeacc;font-family:Vibes,cursive;font-size:clamp(22px,min(7.5vw,4.2vh),40px);font-style:normal;line-height:1.27}
+button{appearance:none;background:none;border:0;display:flex;align-items:center;justify-content:center;padding:0;min-width:43px;min-height:43px;font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid #ffdda5;outline-offset:2px}button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#stage{position:absolute;inset:0;width:100%;height:100%;border-radius:0}
+#action{position:absolute;top:80.4%;left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;font-size:16px;letter-spacing:3px;border:1px solid #ffeed59e;white-space:nowrap;border-radius:80px;min-width:144px;gap:12px;height:clamp(42px,6.3vh,59px);padding:0 24px;background:linear-gradient(150deg,#ccdfff2d,#809ae714);box-shadow:0 0 35px #92ccff1a,inset 0 0 20px #aacbff18;color:#fff9ef}
+#action svg{width:15px;fill:currentColor;stroke:none}
+.tools,.seek{position:absolute;display:flex;align-items:center;gap:4px;inset:0 0 auto 0;padding:10px 14px;padding-top:max(10px,env(safe-area-inset-top));background:linear-gradient(#020615aa,transparent);transition:opacity .24s}
+.tools{justify-content:flex-end}
+#quality{font-size:14px;min-height:34px;letter-spacing:.07em;border:1px solid #d5e3ff70;border-radius:24px;padding:5px 13px;background:#02071647;color:#e8f3ff}
+.seek{top:auto;bottom:0;padding:46px 16px max(55px,env(safe-area-inset-bottom));gap:11px;background:linear-gradient(transparent,#020712b8);font:13px ui-monospace,monospace;color:#ecf2ff}
+#time{margin:0}input{width:100%;height:26px;min-width:40px;accent-color:#ffebcd}
+.hidden,.quiet .tools,.quiet .seek{visibility:hidden;pointer-events:none;opacity:0}
+body.play .cover{opacity:0}
+body.play #action{top:50%;transform:translate(-50%,-50%);background:#020712a6}
+body.play #action.hide{display:none}
+#notice{position:absolute;z-index:3;padding:10px 16px;font-size:14px;border-radius:16px;background:#03081fcf;color:#fff;text-align:center;max-width:94%;left:50%;width:max-content;transform:translateX(-50%);bottom:20%;line-height:1.6}
+[hidden]{display:none!important}
+#notice a{color:#ffe6c5}
+@media(max-height:560px){.title h1{font-size:5vh}.title em{font-size:4.1vh}#action{min-width:116px;height:37px;font-size:14px}.tools{padding:4px 6px}.seek{padding-inline:7px;gap:4px}}
+@media(max-aspect-ratio:49/100){.title{top:63%}#action{top:76.5%}}
+#art{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(100vw,56.25vh);height:min(177.777778vw,100vh);background:#020511}
+@supports(height:100dvh){#art{width:min(100vw,56.25dvh);height:min(177.777778vw,100dvh)}}
+#art canvas{display:block}
+#art [hidden]{display:none}
+#restart{margin-right:auto}
+#quality{font-family:inherit;letter-spacing:.04em;padding:4px 14px;font-size:14px;font-variant-numeric:tabular-nums}
+#settings,#job{position:absolute;z-index:6;top:max(67px,calc(env(safe-area-inset-top) + 55px));right:14px;background:rgba(6,15,35,.95);color:#f4f6ff;box-shadow:0 14px 50px #0006;border-radius:21px;border:1px solid #b3d5ff42;padding:16px 18px 17px;width:336px;max-width:calc(100% - 28px);max-height:calc(100% - 122px);overflow:auto;text-align:left}
+#settings strong,#job strong{font-weight:500;font-size:18px;letter-spacing:.15em}
+#settings .hdline,#settings .opt,.facts,.row,.choice{display:flex;align-items:center;justify-content:space-between}
+#settings .hdline{height:30px}
+#close{font-size:23px;color:#d8e5ff;min-width:34px;height:34px;min-height:34px}
+.facts{font-size:14px;line-height:1.5;margin:8px 0 16px;color:#b2d7ff;font-variant-numeric:tabular-nums}
+.choice{width:100%;margin:6px 0;padding:2px 15px;min-height:46px;border-radius:12px;font-size:16px;background:#a0bdff09;border:1px solid transparent;color:#deebff}
+.choice small{font-size:14px;font-variant-numeric:tabular-nums}
+.choice[aria-pressed="true"]{color:#ffedcb;background:#ffd6ad17;border:1px solid #ffe0b176}
+.opt{font-size:14px;color:#edf3ff;min-height:46px}
+.opt a{color:#d4eaff;text-decoration:underline;text-underline-offset:4px}
+.opt label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#show{width:17px;min-width:17px;height:17px;margin:0}
+#rate{position:absolute;pointer-events:none;top:calc(63px + env(safe-area-inset-top));left:21px;color:#f1f7ffbd;font:13px ui-monospace,monospace;text-shadow:0 2px 6px #000}
+#job{top:50%;left:50%;transform:translate(-50%,-50%);padding:22px}
+#info{font-size:16px;line-height:1.7;color:#d6e7ff}
+#job progress{width:100%;accent-color:#ffeda4;margin-bottom:18px}
+#make,#save{width:100%;background:linear-gradient(105deg,#fff1d7,#eed0be);border-radius:40px;color:#241e2d;min-height:43px;font-size:15px}
+#save{width:auto;padding:6px 20px}
+#cancel{font-size:15px;min-width:64px}
+body.locked #stage,body.locked .tools,body.locked .seek{pointer-events:none;visibility:hidden}
+#notice{bottom:28%;max-width:90%;font-size:15px;background:#071327ee;border:1px solid #d0f0ff33}
+body:not(.play) #notice{bottom:39%}
+#stage,#action{touch-action:manipulation}
+#stage{outline-offset:-3px}
+main:fullscreen{width:100vw;height:100vh;max-height:none}
+#letter{font-size:14px;gap:6px;white-space:nowrap;padding:0 6px}
+#letter svg,#compose svg{width:18px;height:18px}
+#restart{min-width:35px}
+#shortcut{position:absolute;top:85.9%;left:50%;width:96%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:14px;font-size:14px;color:#d1e3ff;letter-spacing:1px}
+#shortcut button{gap:7px;font:inherit;letter-spacing:inherit}
+#shortcut i{width:1px;height:13px;background:#dcefff55}
+.play #shortcut,.locked #shortcut,.guest #shortcut,.finished .seek{display:none}
+#shortcut button:hover,#letter:hover{color:white}
+#action{top:77.6%;background:linear-gradient(140deg,#dcf1ff2e,#83aaf013);height:clamp(39px,5.95vh,54px)}
+body.play.late #action{top:86%;height:39px;min-width:123px;font-size:14px}
+body.play.late .seek{padding:0 14px 49px;gap:5px;font-size:11px;background:none}
+body.play.late:not(.finished) #action{top:82.4%}
+.title{top:63%}
+.guest .title h1,.personal .title h1{font-size:clamp(22px,min(7.7vw,4.2vh),41px);letter-spacing:.12em;text-indent:.12em;padding-inline:4%;overflow-wrap:anywhere;white-space:nowrap}
+.long .title h1{font-size:min(5.5vw,3.08vh)}
+#paper{position:absolute;z-index:9;inset:0;background:radial-gradient(ellipse at center,#030f2545,#020710c9);backdrop-filter:blur(11px);-webkit-backdrop-filter:blur(11px);display:flex;align-items:flex-start;padding:14px 14px max(56px,env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain;text-align:left}
+#desk{box-sizing:border-box;position:relative;margin:auto;padding:24px clamp(15px,5.5vw,26px) 12px;min-width:0;width:100%;max-width:407px;border:1px solid #a3c8ee55;border-radius:25px;background:radial-gradient(ellipse at 52% -10%,#253f619c,transparent 68%),linear-gradient(168deg,#0c1931ed,#071127fa);box-shadow:0 22px 65px #0006,inset 0 1px #eefbff15;color:#f6f7ff}
+#dismiss{position:absolute;right:8px;top:8px;color:#c6def1}
+.postmark{display:flex;align-items:center;gap:14px;justify-content:center;color:#cfe6ff;margin:0 0 11px}
+.postmark i{width:44px;height:1px;background:linear-gradient(to right,transparent,#dcf1ff77)}
+.postmark i:last-child{transform:scaleX(-1)}
+#desk button{font-size:15px;min-height:43px;letter-spacing:.08em;min-width:0;color:#c3dffc}
+#desk h2{font-weight:400;font-family:"Kaiti SC",Kaiti,STSong,"Songti SC",serif;font-size:24px;letter-spacing:.12em;text-indent:.12em;text-align:center;margin:0 auto 22px;color:#eff7ff}
+#desk p,#desk label,#desk textarea,#desk input{font-weight:400;font-size:15px}
+.pair{display:flex;gap:14px;margin-bottom:16px}
+#desk label{display:block;flex:1;min-width:0;color:#dfedff;letter-spacing:.07em}
+#desk textarea,#desk input{display:block;margin:7px 0 0;width:100%;min-width:0;padding:10px 12px;background:#020b1d85;color:white;border:1px solid #a6c9ed42;border-radius:12px;font-family:inherit;font-size:16px;line-height:1.55;appearance:none;-webkit-appearance:none;user-select:text;-webkit-user-select:text;resize:none;outline:0;caret-color:#fff}
+#desk input{height:46px}
+#desk textarea:focus,#desk input:focus{border-color:#c4e6fa;box-shadow:0 0 3px #a4eefe70}
+#desk input::placeholder,#desk textarea::placeholder{color:#99b4d0}
+#counter{font:13px/21px ui-monospace,monospace;float:right;color:#acbfde}
+#desk .help{color:#afc7e0;font-size:13px;line-height:1.55;text-align:center;margin:12px 0 18px}
+#desk .paperBtn{background:linear-gradient(118deg,#e5f4ff,#bbdafa);border-radius:44px;color:#071731;width:100%;min-height:46px;font-size:16px;box-shadow:0 0 28px #8bc0fe19}
+#tryIt,#goBack{margin:6px auto 0}
+#desk #copyState{margin:12px auto 1px}
+#desk .wishes{padding:12px 3px;border-block:1px solid #9bbfde42}
+#desk .wishes p{font-size:17px;line-height:1.82;letter-spacing:.045em;font-family:STSong,"Songti SC",serif;white-space:pre-line;overflow-wrap:anywhere;margin:5px 0}
+#desk #dear,#desk #signature{font-size:15px;color:#ffe2b4}
+#desk #signature{text-align:right}
+.twoBtns{display:flex;align-items:center;margin:8px auto;justify-content:space-evenly}
+.twoBtns button{flex:1}
+.twoBtns button+button{position:relative}
+.twoBtns button+button:before{content:"";display:block;position:absolute;left:0;width:1px;height:14px;background:#aac9f240}
+#desk .subtle{margin:6px auto 0}
+#desk .subtle button{font-size:14px}
+#manual{word-break:break-all}
+#picture{display:block;max-width:100%;max-height:57vh;border-radius:12px;margin:auto;user-select:auto;-webkit-user-select:auto;-webkit-touch-callout:default}
+#picture:not([src]){display:none}
+#movieText{position:absolute;top:50%;left:50%;width:min(100vw,56.25vh);height:min(100vh,177.77778vw);transform:translate(-50%,-50%);pointer-events:none;color:#fff8ed;text-shadow:0 1px 6px #06101d;font-size:min(4.1vw,2.31vh);text-align:center;font-family:KaiTi,STKaiti,STSong,serif}
+#movieText div{position:absolute;width:92%;left:4%;overflow-wrap:anywhere}
+#movieTo{top:10.5%;color:#e8f6ff}
+#movieBy{top:66.3%;font-size:.93em;color:#e4f0ff}
+#movieNote{top:70.7%;line-height:1.52;white-space:pre-line}
+@media (max-height:715px){#action{top:76.5%}#shortcut{top:83.8%;font-size:13px}#desk{padding-top:16px}#desk h2{margin-bottom:15px}.postmark{margin-bottom:4px}.tools{padding-inline:7px;gap:2px}.title{top:62.5%}body.play.late:not(.finished) #action{top:81%}}
+@media(max-width:365px){#letter{font-size:13px;gap:3px;padding:0 2px}#quality{font-size:13px;padding:3px 9px}#full{min-width:35px}}
+@media(max-height:520px){#paper{position:fixed;margin:auto;width:100vw;padding:6px 10px 45px}main:has(#paper:not([hidden])){width:100vw}.title{top:57%}#shortcut{top:80%;font-size:12px}#action{top:70%;height:32px}.tools{padding-inline:2px}.tools button{min-width:28px}#restart{display:none}#full{min-width:31px}#quality{padding:2px 6px}#letter svg{display:none}}
+
+</style></head>
+<body>
+<main id="panel">
+<div id="art"><canvas id="scene" hidden></canvas></div>
+<div class="cover"><div class="title"><h1>雪光来信</h1><em>Merry Christmas</em></div></div>
+<button id="stage" aria-label="播放雪光来信"><span id="action"><svg viewBox="0 0 24 24"><path d="M5 4Q5 1.7 7 3l14 8q1.7 1 0 2l-14 8q-2 1.3-2-1Z"/></svg><span id="caption">点亮星光</span></span></button>
+<div id="shortcut"><button id="compose"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7l8.1 6a1.6 1.6 0 0 0 1.8 0L21 7"/></svg><span id="composeText">制作专属贺卡</span></button><i></i><button id="jump">预览片尾</button></div><div class="tools"><button id="letter"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7l8.1 6a1.6 1.6 0 0 0 1.8 0L21 7"/></svg><span id="penLabel">写贺卡</span></button><button aria-label="从头重播" id="restart"><svg viewBox="0 0 24 24"><path d="M5 10a8 8 0 1 1 1.3 7M5 4v6h6"/></svg></button>
+<button id="quality" aria-label="画质与帧率" aria-expanded="false" aria-controls="settings">4K 原画</button>
+<button id="full" aria-label="切换全屏"><svg viewBox="0 0 24 24"><path d="M3 9V4h5M16 4h5v5m0 6v5h-5m-8 0H3v-5"/></svg></button>
+</div>
+<div class="seek hidden" id="scrub"><span id="time">0:00</span><input type="range" step=".05" min="0" max="38" value="0" id="slider" aria-label="播放进度"><span>0:38</span></div>
+<section id="settings" hidden aria-label="实时画质">
+<div class="hdline"><strong>实时画质</strong><button aria-label="关闭设置" id="close">×</button></div>
+<div class="facts"><span id="size">2160 × 3840</span><span id="fps">跟随屏幕刷新率</span></div>
+<button class="choice" data-width="2160" aria-pressed="true"><span>4K 原画</span><small>2160 × 3840</small></button>
+<button class="choice" data-width="1440" aria-pressed="false"><span>超清</span><small>1440 × 2560</small></button>
+<button class="choice" data-width="1080" aria-pressed="false"><span>高刷优先</span><small>1080 × 1920</small></button>
+<div class="opt"><label><input type="checkbox" id="show"> 显示实时帧率</label></div>
+<button id="make" hidden>导出 4K 240 帧 MP4</button>
+</section>
+<section id="job" role="dialog" aria-modal="true" aria-label="导出视频" hidden>
+<strong id="jobTitle">4K 电影原画</strong>
+<p id="info">逐帧渲染 38 秒竖屏视频，无声版。请预留至少 1 GB 空间，保存时保持页面在前台。</p>
+<progress max="9120" value="0" hidden></progress>
+<div class="row"><button id="cancel">返回</button><button id="save">选择保存位置</button></div>
+</section>
+<span id="rate" hidden></span>
+<div role="status" id="notice" hidden></div>
+<section id="paper" hidden role="dialog" aria-modal="true" aria-label="圣诞贺卡">
+ <div id="desk">
+  <button type="button" id="dismiss" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <div class="postmark" aria-hidden="true"><i></i><svg viewBox="0 0 48 48" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><defs><path id="a" d="M24 24V2M18 7l6 6 6-6M18 15l6 5 6-5"/></defs><use href="#a"/><use href="#a" transform="rotate(60 24 24)"/><use href="#a" transform="rotate(120 24 24)"/><use href="#a" transform="rotate(180 24 24)"/><use href="#a" transform="rotate(240 24 24)"/><use href="#a" transform="rotate(300 24 24)"/></svg><i></i></div>
+  <form id="writer">
+   <h2>写一张圣诞贺卡</h2>
+   <div class="pair"><label>送给<input id="who" type="text" maxlength="12" placeholder="对方的名字" autocomplete="off" enterkeyhint="next"></label><label>署名<input id="by" type="text" maxlength="12" placeholder="你的名字" autocomplete="off" enterkeyhint="next"></label></div>
+   <label>想说的话<span id="counter"></span><textarea id="note" rows="3" maxlength="28" placeholder="写一句圣诞祝福吧" required></textarea></label>
+   <p class="help">名字可以留空。收到链接的人都能读到这张贺卡。</p>
+   <button type="submit" class="paperBtn">生成专属贺卡</button>
+   <button type="button" id="tryIt">预览片尾</button>
+  </form>
+  <section id="post" hidden>
+   <h2 id="letterTitle">圣诞快乐</h2>
+   <div class="wishes">
+    <p id="dear"></p>
+    <p id="words"></p>
+    <p id="signature"></p>
+   </div>
+   <div class="twoBtns"><button id="again">完整播放</button><button id="seeEnd">预览片尾</button></div>
+   <div id="sendOptions">
+    <button id="copyCard" class="paperBtn">复制微信分享链接</button>
+    <p id="copyState" class="help" role="status">复制后，粘贴到微信聊天里发送。</p>
+    <textarea readonly id="manual" hidden rows="3" aria-label="专属链接"></textarea>
+    <div class="twoBtns subtle"><button id="change">修改贺卡</button><button id="makePoster">二维码海报</button></div>
+   </div>
+   <button type="button" class="paperBtn" id="newCard" hidden>我也写一张</button>
+  </section>
+  <div id="print" hidden><img id="picture" alt="圣诞贺卡专属二维码海报"><p class="help" id="printInfo">长按海报保存或转发，识别二维码即可打开贺卡。</p><button id="goBack">返回贺卡</button></div>
+ </div>
+</section>
+
+</main>
+<script src="night.js"></script>
+<script>
+(function(){
+'use strict';
+var $=id=>document.getElementById(id);
+var stage=$('stage'),btn=$('action'),scrub=$('scrub'),slider=$('slider'),q=$('quality'),sheet=$('settings'),fps=$('fps'),rate=$('rate'),job=$('job'),body=document.body;
+var isLive=false,wants=false,ready=false,broken=false,drawing=false,started=false,ended=false,busy=false,aborted=false;
+var value=0,width=2160,anchor=0,rid=0,tickStart=0,count=0,uiTimer,tipTimer,lastBar=-1,lastSlider=-1,render,shouldResume=false;
+function notice(text,delay){clearTimeout(tipTimer);$('notice').innerHTML=text;$('notice').hidden=!text;if(delay)tipTimer=setTimeout(()=>notice(''),delay)}
+function ui(){clearTimeout(uiTimer);body.classList.remove('quiet');if(isLive&&sheet.hidden&&!busy)uiTimer=setTimeout(()=>body.classList.add('quiet'),2150)}
+function prompt(text){$('caption').textContent=text;btn.classList.toggle('hide',!text);stage.setAttribute('aria-label',text||'暂停')}
+function closeSettings(){sheet.hidden=true;q.setAttribute('aria-expanded','false');ui()}
+function clearRate(){tickStart=0;count=0;fps.textContent='跟随屏幕刷新率';rate.textContent=''}
+function refresh(t){
+ if(!tickStart){tickStart=t;count=0;return}
+ count++;
+ if(t-tickStart>700){
+  let n=Math.round(count*1000/(t-tickStart));
+  if(n>0)fps.textContent=rate.textContent=n+' FPS';
+  tickStart=t;count=0
+ }
+}
+function brokenSky(){
+ if(broken)return;
+ broken=true;ready=false;wants=false;isLive=false;cancelAnimationFrame(rid);closeSettings();busy=false;job.hidden=true;body.classList.remove('locked','play');scrub.classList.add('hidden');q.hidden=true;
+ notice('无法启动实时粒子，请使用支持 WebGL 2 的浏览器。');
+ prompt('重新加载');ui()
+}
+window.addEventListener('lostsky',brokenSky);
+function progress(){
+ const u=Math.floor(value);
+ if(u!==lastBar){body.classList.toggle('late',value>29)}
+ body.classList.toggle('finished',value>=38);
+ if(u!==lastBar){lastBar=u;$('time').textContent='0:'+('0'+u).slice(-2)}
+ if(!isLive||value===38||Math.abs(value-lastSlider)>=(body.classList.contains('quiet') ? .2 : .033)){slider.value=value;lastSlider=value}
+}
+function draw(){
+ if(!ready||busy)return false;
+ try{
+  const c=render(value,width);
+  if(c.width!==width||c.height!==width*16/9)throw Error('resolution');
+  progress();return true;
+ }catch(e){console.warn('Scene unavailable',e.message);brokenSky();return false}
+}
+function frame(t){
+ if(!isLive)return;
+ const now=performance.now();value=Math.min(38,Math.max(0,(now-anchor)/1000));
+ if(!draw())return;
+ refresh(t);
+ if(value>=38){ended=true;pause();return}
+ rid=requestAnimationFrame(frame);
+}
+function pause(){
+ wants=false;isLive=false;cancelAnimationFrame(rid);progress();ui();
+ prompt(ended?'再看一次':started?'继续播放':'点亮星光')
+}
+function play(){
+ if(broken){location.reload();return}
+ if(busy)return;
+ if(ended||value>=38){ended=false;value=0}
+ wants=true;clearRate();
+ if(!ready){
+  prompt('正在点亮…');
+  return
+ }
+ if(!draw())return;
+ isLive=true;started=true;body.classList.add('play');scrub.classList.remove('hidden');notice('');
+ anchor=performance.now()-value*1000;prompt('');ui();
+ cancelAnimationFrame(rid);rid=requestAnimationFrame(frame)
+}
+function toggle(){if(!sheet.hidden){closeSettings();return}if(isLive||wants){pause();return}play()}
+stage.onclick=toggle;
+$('restart').onclick=()=>{closeSettings();value=0;ended=false;play()};
+slider.oninput=()=>{value=+slider.value;ended=value>=38;anchor=performance.now()-value*1000;clearRate();if(!isLive){draw();prompt(ended?'再看一次':'继续播放')}else progress();ui()};
+$('show').onchange=()=>{rate.hidden=!$('show').checked};
+q.onclick=()=>{sheet.hidden=!sheet.hidden;q.setAttribute('aria-expanded',String(!sheet.hidden));ui()};
+$('close').onclick=closeSettings;
+document.querySelectorAll('[data-width]').forEach(b=>b.onclick=()=>{
+ width=Number(b.dataset.width);q.textContent=b.querySelector('span').textContent;
+ document.querySelectorAll('[data-width]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ $('size').textContent=width+' × '+width*16/9;clearRate();if(started&&!isLive)draw();closeSettings()
+});
+var full=$('full'),doc=document.documentElement;
+if(!doc.requestFullscreen&&!doc.webkitRequestFullscreen)full.hidden=true;
+full.onclick=()=>{
+ try{const task=document.fullscreenElement||document.webkitFullscreenElement?(document.exitFullscreen||document.webkitExitFullscreen).call(document):(doc.requestFullscreen||doc.webkitRequestFullscreen).call(doc);if(task)task.catch(()=>notice('当前浏览器未开启全屏',1600))}catch(e){notice('当前浏览器未开启全屏',1600)}ui()
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&isLive)pause()});
+document.addEventListener('mousemove',ui);
+document.addEventListener('keydown',ev=>{if(busy||!job.hidden||!$('paper').hidden)return;if(ev.key==='Escape')closeSettings();if(ev.code==='Space'&&ev.target===body){ev.preventDefault();toggle()}});
+function load(path){
+ return new Promise((ok,no)=>{
+  const tag=document.createElement('script');tag.charset='utf-8';tag.src=path;tag.onload=ok;tag.onerror=no;document.head.appendChild(tag)
+ })
+}
+function getReady(){
+ const timer=setTimeout(()=>{if(!ready&&!broken)notice('星光正在加载，请稍候…')},11500);
+ load('winter.js').then(()=>window.Starlight.ready).then(()=>{
+  clearTimeout(timer);if(broken)return;
+  ready=true;render=Starlight.paint;if(window.cardData)Starlight.personalize(window.cardData);
+  notice('');
+  if(wants)play();
+  if(window.VideoFrame&&window.VideoEncoder&&window.showSaveFilePicker)VideoEncoder.isConfigSupported({codec:'avc1.42003e',width:2160,height:3840,bitrate:47000000,framerate:240,latencyMode:'realtime',avc:{format:'avc'}}).then(r=>{$('make').hidden=!r.supported}).catch(()=>{});
+ }).catch(e=>{console.warn('WebGL startup',e.message);brokenSky()})
+}
+window.xmas={
+ running:()=>isLive||wants,stop:pause,resume:play,
+ refresh:()=>{if(started&&!isLive&&!busy)draw()},
+ jump:t=>{closeSettings();ended=false;value=t;play()}
+};
+getReady();
+const info=$('info'),prog=document.querySelector('progress'),cancel=$('cancel'),submit=$('save'),jobTitle=$('jobTitle'),desc=info.textContent;
+$('make').onclick=()=>{
+ shouldResume=isLive;pause();closeSettings();job.hidden=false;info.textContent=desc;
+ jobTitle.textContent='4K · 240 帧';submit.hidden=false;prog.hidden=true;cancel.textContent='返回';body.classList.add('locked')
+};
+function exitJob(){job.hidden=true;body.classList.remove('locked');if(shouldResume)play();else if(started)draw()}
+cancel.onclick=()=>{if(!busy){exitJob();return}aborted=true;cancel.disabled=true;cancel.textContent='正在取消…'};
+submit.onclick=async()=>{
+ let file,wake;
+ try{
+  file=await window.showSaveFilePicker({suggestedName:'雪光来信-4K240.mp4',types:[{description:'MP4',accept:{'video/mp4':['.mp4']}}]});
+ }catch(e){if(e.name!=='AbortError')info.textContent='当前浏览器无法使用文件保存窗口。请使用桌面 Chrome 或 Edge。';return}
+ busy=true;aborted=false;submit.hidden=true;cancel.textContent='取消导出';prog.hidden=false;prog.value=0;jobTitle.textContent='正在准备视频';info.textContent='请保持当前页面打开。';
+ try{
+  if(navigator.wakeLock)try{wake=await navigator.wakeLock.request('screen')}catch(ignore){}
+  if(!window.Mp4Muxer)await load('mux.js');
+  if(!window.writeMaster)await load('encode.js');
+  await window.writeMaster({handle:file,paint:render,aborted:()=>aborted,progress:n=>{
+   prog.value=n;jobTitle.textContent='正在导出 '+Math.floor(n/91.2)+'%';info.textContent=n.toLocaleString()+' / 9,120 帧 · 2160 × 3840'
+  }});
+  jobTitle.textContent='4K 视频已保存';info.textContent='文件已写入所选位置。'+file.name;
+ }catch(e){jobTitle.textContent=aborted?'已取消导出':'未完成导出';info.textContent=aborted?'可以继续播放。':'请确认磁盘空间充足，并使用支持 4K 240 帧编码的桌面浏览器。';console.warn(e.message)}
+ finally{if(wake)wake.release().catch(()=>{});cancel.disabled=false;cancel.textContent='返回';busy=false;prog.hidden=true;if(started)draw()}
+}
+})();
+
+</script>
+<script src="letter.js" charset="utf-8"></script></body></html>
